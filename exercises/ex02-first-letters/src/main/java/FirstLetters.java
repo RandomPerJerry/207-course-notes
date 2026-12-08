@@ -26,6 +26,12 @@ public class FirstLetters {
      */
     public static String firstLetters(String words) {
         // TODO: complete
-        return "";
+        StringBuilder res = new StringBuilder();
+        String[] splitWords = words.split(" ");   // Java uses camelCase, not snake_case
+        for (String word : splitWords) {          // for-each loop: no index needed
+            res.append(word.charAt(0));
+        }
+        return res.toString();
+
     }
 }

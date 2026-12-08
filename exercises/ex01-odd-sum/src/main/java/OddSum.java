@@ -31,6 +31,17 @@ public class OddSum {
         //       Recall arr.length gives the number of elements.
         //       You can index into arrays as we do in Python
         //       (e.g. arr[i] gives you the item at index i).
-        return 0;
+
+        if (arr.length <= 1) {
+            return 0;
+        }
+
+        int acc = 0;
+
+        for (int i = 1; i <= arr.length - 1; i += 2) {
+            acc += arr[i];
+        }
+
+        return acc;
     }
 }
